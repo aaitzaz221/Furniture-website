@@ -27,7 +27,7 @@ nav a:hover { color: #d99a26; }
 /* ===== Hero: background image yahan lagi hai ===== */
 /* .hero is liye ke HTML mein class="hero" hai, dot class ke liye hota hai */
 .hero {
-  background-image: url("photos/furniture-images/furniture-images/hero-background.jpg");
+  background-image: url("furniture-images/hero-background.jpg");
   background-size: cover;
   background-position: center;
   min-height: 520px;
