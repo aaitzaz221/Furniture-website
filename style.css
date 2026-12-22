@@ -164,3 +164,15 @@ nav a:hover { color: #d99a26; }
 /* Buy now WhatsApp button */
 .buy-btn{display:inline-block;background:#25D366;color:white;padding:10px 20px;border-radius:25px;text-decoration:none;font-weight:bold;}
 .buy-btn:hover{background:#1da851;}
+
+/* ===== Mobile fix: products 2-2, hero background theek ===== */
+@media (max-width: 520px) {
+  .products { grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 20px 12px; }
+  .card { padding: 10px; }
+  .card img { height: 120px; }
+  .card h3 { font-size: 15px; }
+  .card p { font-size: 13px; }
+  .buy-btn { padding: 8px 14px; font-size: 14px; }
+  .hero { min-height: 380px; padding: 40px 20px; background-position: center center; }
+  .hero h1 { font-size: 26px; }
+}
