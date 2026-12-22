@@ -1,0 +1,178 @@
+/* ===== Poori website ka basic style ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fdfaf5;
+  color: #222;
+}
+
+/* ===== Upar wali patti (nav) ===== */
+nav {
+  background: #fff8ee;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* nav a = nav ke andar wale links (Home, Shop, About) */
+nav a {
+  margin: 0 15px;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover { color: #d99a26; }
+.logo { font-size: 22px; margin: 0; }
+
+/* ===== Hero: background image yahan lagi hai ===== */
+/* .hero is liye ke HTML mein class="hero" hai, dot class ke liye hota hai */
+.hero {
+  background-image: url("furniture-images/hero-background.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 520px;
+  padding: 70px 60px;
+  box-sizing: border-box;
+}
+.hero h1 { font-size: 42px; line-height: 1.2; margin: 0 0 15px; }
+.hero p { font-size: 16px; color: #444; margin-bottom: 25px; }
+
+/* Shop Now button (asal mein link hai jo shop.html kholta hai) */
+.btn {
+  background: #f5b942;
+  color: #222;
+  padding: 12px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+.btn:hover { background: #eaa92e; }
+
+.heading { text-align: center; margin: 40px 0 10px; font-size: 30px; }
+
+/* ===== Products wali bari shelf ===== */
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+/* ===== Ek product ka card (chhota dabba) ===== */
+.card {
+  background: white;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+}
+/* .card img = card ke andar wali tasaveer */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.card h3 { margin: 12px 0 6px; font-size: 17px; }
+.desc { color: #666; font-size: 13px; margin: 0 0 8px; }
+.price { font-weight: bold; font-size: 17px; margin: 0 0 12px; }
+.card button {
+  background: #f5b942;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.card button:hover { background: #eaa92e; }
+
+/* ===== About (id hai, is liye # lagta hai) ===== */
+#about {
+  padding: 70px 30px;
+  text-align: center;
+  background: linear-gradient(180deg, #fff8ee, #fff3e0);
+}
+.about-small {
+  color: #d99a26;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+.about-title { font-size: 40px; margin: 0 0 12px; }
+.about-subtitle {
+  max-width: 720px;
+  margin: 0 auto 22px;
+  font-size: 19px;
+  line-height: 1.6;
+  color: #333;
+}
+.about-text {
+  max-width: 760px;
+  margin: 0 auto 16px;
+  line-height: 1.8;
+  color: #555;
+}
+/* Skills wale cards ki grid */
+.about-skills {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1050px;
+  margin: 40px auto 0;
+}
+.about-skill {
+  background: white;
+  border: 1px solid #f3e2c2;
+  border-top: 5px solid #f5b942;
+  border-radius: 14px;
+  padding: 24px 18px;
+  box-shadow: 0 8px 20px rgba(217, 154, 38, 0.12);
+}
+.about-skill h3 { margin: 0 0 10px; font-size: 20px; }
+.about-skill p { margin: 0; color: #666; font-size: 14px; line-height: 1.6; }
+/* Stats wali patti */
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  max-width: 1050px;
+  margin: 28px auto 0;
+  background: #2b2118;
+  border-radius: 16px;
+  padding: 26px 20px;
+}
+.about-stat strong { display: block; color: #f5b942; font-size: 21px; margin-bottom: 5px; }
+.about-stat span { color: #fff3e0; font-size: 13px; }
+
+/* ===== Chhoti screen (mobile) ke liye ===== */
+@media (max-width: 900px) {
+  .products { grid-template-columns: repeat(2, 1fr); }
+  .hero { padding: 40px 25px; min-height: 420px; }
+  .hero h1 { font-size: 30px; }
+  .about-skills, .about-stats { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .products { grid-template-columns: 1fr; }
+  nav { flex-direction: column; gap: 10px; }
+  #about { padding: 50px 18px; }
+  .about-title { font-size: 32px; }
+  .about-skills, .about-stats { grid-template-columns: 1fr; }
+}
+
+/* Buy now WhatsApp button */
+.buy-btn{display:inline-block;background:#25D366;color:white;padding:10px 20px;border-radius:25px;text-decoration:none;font-weight:bold;}
+.buy-btn:hover{background:#1da851;}
+
+/* ===== Mobile fix: products 2-2, hero background theek ===== */
+@media (max-width: 520px) {
+  .products { grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 20px 12px; }
+  .card { padding: 10px; }
+  .card img { height: 120px; }
+  .card h3 { font-size: 15px; }
+  .card p { font-size: 13px; }
+  .buy-btn { padding: 8px 14px; font-size: 14px; }
+  .hero { min-height: 380px; padding: 40px 20px; background-position: center center; }
+  .hero h1 { font-size: 26px; }
+}
