@@ -1,178 +1,169 @@
-/* ===== Poori website ka basic style ===== */
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  background: #fdfaf5;
-  color: #222;
+/* ===== Furnitir advanced professional theme ===== */
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#241a12;
+  --brown:#4a2c17;
+  --brown2:#6b4423;
+  --gold:#c9973f;
+  --gold2:#e3b45c;
+  --cream:#faf5ec;
+  --soft:#f3e8d8;
+  --muted:#7a6a5c;
+  --line:#e9dcc8;
+  --green:#1faa55;
 }
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
 
-/* ===== Upar wali patti (nav) ===== */
-nav {
-  background: #fff8ee;
-  padding: 15px 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-/* nav a = nav ke andar wale links (Home, Shop, About) */
-nav a {
-  margin: 0 15px;
-  color: #333;
-  text-decoration: none;
-  font-weight: bold;
-}
-nav a:hover { color: #d99a26; }
-.logo { font-size: 22px; margin: 0; }
+.topbar{background:var(--brown);color:#f3e2c2;text-align:center;padding:8px 15px;font-size:13px;letter-spacing:.4px}
 
-/* ===== Hero: background image yahan lagi hai ===== */
-/* .hero is liye ke HTML mein class="hero" hai, dot class ke liye hota hai */
-.hero {
-  background-image: url("furniture-images/hero-background.jpg");
-  background-size: cover;
-  background-position: center;
-  min-height: 520px;
-  padding: 70px 60px;
-  box-sizing: border-box;
+nav{
+  background:rgba(255,252,246,.96);
+  padding:16px 5%;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+  position:sticky;top:0;z-index:100;
+  box-shadow:0 2px 18px rgba(74,44,23,.10);
 }
-.hero h1 { font-size: 42px; line-height: 1.2; margin: 0 0 15px; }
-.hero p { font-size: 16px; color: #444; margin-bottom: 25px; }
+.logo{font-family:Georgia,serif;font-size:30px;font-weight:700;color:var(--brown);letter-spacing:.5px}
+nav .links{display:flex;gap:26px;align-items:center}
+nav .links a{color:#4c3a2a;font-weight:600;font-size:15px;padding:4px 0}
+nav .links a:hover,nav .links a.active{color:var(--brown);border-bottom:2px solid var(--gold)}
 
-/* Shop Now button (asal mein link hai jo shop.html kholta hai) */
-.btn {
-  background: #f5b942;
-  color: #222;
-  padding: 12px 28px;
-  border-radius: 25px;
-  text-decoration: none;
-  font-weight: bold;
-  display: inline-block;
+.hero{
+  background:
+    linear-gradient(90deg,rgba(36,20,8,.78) 0%,rgba(36,20,8,.55) 45%,rgba(36,20,8,.15) 100%),
+    url("furniture-images/hero-background.jpg");
+  background-size:cover;
+  background-position:center;
+  min-height:560px;
+  display:flex;align-items:center;
+  padding:80px 5%;
 }
-.btn:hover { background: #eaa92e; }
+.hero-text{max-width:600px;color:#fff}
+.eyebrow{color:var(--gold2);letter-spacing:3px;font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-family:Georgia,serif;font-size:50px;line-height:1.18;font-weight:600;margin-bottom:18px}
+.hero p{font-size:18px;color:#f5e9d6;margin-bottom:30px;max-width:520px}
+.btn{
+  display:inline-block;background:var(--gold);color:#2a1a08;
+  padding:15px 36px;border-radius:30px;font-weight:800;font-size:15px;
+  transition:transform .2s ease,background .2s ease;
+}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid #fff;margin-left:10px}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
 
-.heading { text-align: center; margin: 40px 0 10px; font-size: 30px; }
+.features{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+  max-width:1180px;margin:-42px auto 0;padding:0 5%;position:relative;z-index:5;
+}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:22px;display:flex;gap:14px;align-items:center;
+  box-shadow:0 12px 30px rgba(74,44,23,.10);
+}
+.feature span{font-size:30px}
+.feature strong{display:block;color:var(--brown);font-size:16px}
+.feature p{color:var(--muted);font-size:13px}
 
-/* ===== Products wali bari shelf ===== */
-.products {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  padding: 30px;
-}
+.heading{font-family:Georgia,serif;text-align:center;margin:65px 0 6px;font-size:38px;color:var(--brown);font-weight:600}
+.subheading{text-align:center;color:var(--muted);margin-bottom:8px}
+.center{text-align:center;margin:10px 0 60px}
 
-/* ===== Ek product ka card (chhota dabba) ===== */
-.card {
-  background: white;
-  border: 1px solid #eeeeee;
-  border-radius: 12px;
-  padding: 15px;
-  text-align: center;
+.shop-hero{
+  background:linear-gradient(120deg,#33200f,#6b4423);
+  color:#fff;text-align:center;padding:60px 20px;
 }
-/* .card img = card ke andar wali tasaveer */
-.card img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 8px;
-}
-.card h3 { margin: 12px 0 6px; font-size: 17px; }
-.desc { color: #666; font-size: 13px; margin: 0 0 8px; }
-.price { font-weight: bold; font-size: 17px; margin: 0 0 12px; }
-.card button {
-  background: #f5b942;
-  border: none;
-  padding: 9px 20px;
-  border-radius: 20px;
-  font-weight: bold;
-  cursor: pointer;
-}
-.card button:hover { background: #eaa92e; }
+.shop-hero h1{font-family:Georgia,serif;font-size:44px;font-weight:600}
+.shop-hero p{color:#f0ddba;margin-top:8px;font-size:17px}
 
-/* ===== About (id hai, is liye # lagta hai) ===== */
-#about {
-  padding: 70px 30px;
-  text-align: center;
-  background: linear-gradient(180deg, #fff8ee, #fff3e0);
+.products{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:22px;
+  max-width:1240px;margin:0 auto;padding:32px 5% 45px;
 }
-.about-small {
-  color: #d99a26;
-  font-weight: bold;
-  letter-spacing: 3px;
-  font-size: 13px;
-  margin: 0 0 10px;
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  text-align:center;padding-bottom:20px;
+  box-shadow:0 6px 20px rgba(74,44,23,.07);
+  transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
 }
-.about-title { font-size: 40px; margin: 0 0 12px; }
-.about-subtitle {
-  max-width: 720px;
-  margin: 0 auto 22px;
-  font-size: 19px;
-  line-height: 1.6;
-  color: #333;
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(74,44,23,.16)}
+.card img{width:100%;height:230px;object-fit:cover}
+.card h3{margin:16px 12px 5px;font-size:17px;color:var(--ink)}
+.desc{color:var(--muted);font-size:13px;margin:0 14px 10px;flex:1}
+.price{font-weight:800;font-size:18px;color:var(--brown);margin:0 0 14px}
+.buy-btn{
+  display:inline-block;align-self:center;
+  background:var(--green);color:#fff;padding:11px 26px;border-radius:25px;
+  font-weight:800;font-size:14px;transition:background .2s ease,transform .2s ease;
 }
-.about-text {
-  max-width: 760px;
-  margin: 0 auto 16px;
-  line-height: 1.8;
-  color: #555;
-}
-/* Skills wale cards ki grid */
-.about-skills {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  max-width: 1050px;
-  margin: 40px auto 0;
-}
-.about-skill {
-  background: white;
-  border: 1px solid #f3e2c2;
-  border-top: 5px solid #f5b942;
-  border-radius: 14px;
-  padding: 24px 18px;
-  box-shadow: 0 8px 20px rgba(217, 154, 38, 0.12);
-}
-.about-skill h3 { margin: 0 0 10px; font-size: 20px; }
-.about-skill p { margin: 0; color: #666; font-size: 14px; line-height: 1.6; }
-/* Stats wali patti */
-.about-stats {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  max-width: 1050px;
-  margin: 28px auto 0;
-  background: #2b2118;
-  border-radius: 16px;
-  padding: 26px 20px;
-}
-.about-stat strong { display: block; color: #f5b942; font-size: 21px; margin-bottom: 5px; }
-.about-stat span { color: #fff3e0; font-size: 13px; }
+.buy-btn:hover{background:#178a44;transform:translateY(-2px)}
 
-/* ===== Chhoti screen (mobile) ke liye ===== */
-@media (max-width: 900px) {
-  .products { grid-template-columns: repeat(2, 1fr); }
-  .hero { padding: 40px 25px; min-height: 420px; }
-  .hero h1 { font-size: 30px; }
-  .about-skills, .about-stats { grid-template-columns: repeat(2, 1fr); }
+#about{padding:75px 5%;text-align:center;background:linear-gradient(180deg,#fffaf1,#f6ead6)}
+.about-small{color:var(--gold);font-weight:800;letter-spacing:3px;font-size:13px;margin-bottom:10px}
+.about-title{font-family:Georgia,serif;font-size:42px;color:var(--brown);font-weight:600;margin-bottom:14px}
+.about-subtitle{max-width:720px;margin:0 auto 22px;font-size:19px;line-height:1.65;color:#3d2c1e}
+.about-text{max-width:760px;margin:0 auto 16px;line-height:1.85;color:#5c4a38}
+.about-skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1080px;margin:42px auto 0}
+.about-skill{
+  background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);
+  border-radius:16px;padding:26px 18px;box-shadow:0 10px 24px rgba(74,44,23,.08);
 }
-@media (max-width: 520px) {
-  .products { grid-template-columns: 1fr; }
-  nav { flex-direction: column; gap: 10px; }
-  #about { padding: 50px 18px; }
-  .about-title { font-size: 32px; }
-  .about-skills, .about-stats { grid-template-columns: 1fr; }
+.about-skill h3{margin-bottom:10px;font-size:20px;color:var(--brown)}
+.about-skill p{color:var(--muted);font-size:14px;line-height:1.65}
+.about-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+  max-width:1080px;margin:28px auto 0;background:var(--brown);
+  border-radius:18px;padding:30px 20px;
 }
+.about-stat strong{display:block;color:var(--gold2);font-size:22px;margin-bottom:5px}
+.about-stat span{color:#f3e2c2;font-size:13px}
 
-/* Buy now WhatsApp button */
-.buy-btn{display:inline-block;background:#25D366;color:white;padding:10px 20px;border-radius:25px;text-decoration:none;font-weight:bold;}
-.buy-btn:hover{background:#1da851;}
+footer{background:#211409;color:#d9c6a8;text-align:center;padding:42px 5% 30px;line-height:2}
+.footer-logo{font-family:Georgia,serif;font-size:30px;color:#fff;font-weight:700}
+footer a{color:#f3e2c2;font-weight:600}
+footer a:hover{color:var(--gold2)}
+footer .copy{font-size:13px;color:#a98f6f;margin-top:10px}
 
-/* ===== Mobile fix: products 2-2, hero background theek ===== */
-@media (max-width: 520px) {
-  .products { grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 20px 12px; }
-  .card { padding: 10px; }
-  .card img { height: 120px; }
-  .card h3 { font-size: 15px; }
-  .card p { font-size: 13px; }
-  .buy-btn { padding: 8px 14px; font-size: 14px; }
-  .hero { min-height: 380px; padding: 40px 20px; background-position: center center; }
-  .hero h1 { font-size: 26px; }
+@media(max-width:1000px){
+  .products{grid-template-columns:repeat(3,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .about-skills{grid-template-columns:repeat(2,1fr)}
+  .hero h1{font-size:42px}
+}
+@media(max-width:700px){
+  nav{padding:14px 5%}
+  .logo{font-size:25px}
+  nav .links{gap:18px}
+  .hero{
+    min-height:440px;padding:55px 6%;
+    background:
+      linear-gradient(180deg,rgba(36,20,8,.72) 0%,rgba(36,20,8,.55) 100%),
+      url("furniture-images/hero-background.jpg");
+    background-size:cover;background-position:center;
+  }
+  .hero h1{font-size:32px}
+  .hero p{font-size:16px}
+  .btn{padding:13px 28px}
+  .btn-ghost{margin-left:0;margin-top:12px}
+  .features{grid-template-columns:1fr 1fr;margin-top:22px;gap:12px}
+  .feature{padding:16px;flex-direction:column;text-align:center;gap:8px}
+  .heading{font-size:30px;margin-top:45px}
+  .products{grid-template-columns:repeat(2,1fr);gap:13px;padding:24px 4% 35px}
+  .card img{height:140px}
+  .card h3{font-size:15px;margin:12px 8px 4px}
+  .desc{font-size:12px;margin:0 9px 8px}
+  .price{font-size:16px}
+  .buy-btn{padding:9px 18px;font-size:13px}
+  .shop-hero{padding:45px 18px}
+  .shop-hero h1{font-size:33px}
+  #about{padding:55px 5%}
+  .about-title{font-size:33px}
+  .about-skills,.about-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:380px){
+  .features{grid-template-columns:1fr}
+  .about-skills,.about-stats{grid-template-columns:1fr}
 }
